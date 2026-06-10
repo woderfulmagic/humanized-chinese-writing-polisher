@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local validation outputs
+_tmp_validation/
+cleaned_style_samples/
+style_report.md
+
+# Personal or private writing samples.
+# Keep README and .gitkeep files tracked so the folder contract is visible.
+style_samples/*
+!style_samples/README.md
+!style_samples/.gitkeep
+
+iteration_logs/*
+!iteration_logs/README.md
+!iteration_logs/feedback_log_template.md
+!iteration_logs/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

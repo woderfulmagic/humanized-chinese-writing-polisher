@@ -1,0 +1,99 @@
+profile_name: "中文真人感个人风格"
+version: "0.1"
+updated_at: "YYYY-MM-DD"
+
+content_types:
+  - "短视频口播"
+  - "文章"
+  - "社媒文案"
+
+audience:
+  description: "填写目标读者/观众"
+  knowledge_level: "小白 / 入门 / 进阶 / 专业"
+  expectations:
+    - "听得懂"
+    - "不端着"
+    - "有实际帮助"
+
+voice:
+  persona: "像一个懂行的人坐下来跟你聊天"
+  tone:
+    - "自然"
+    - "清楚"
+    - "直接"
+  emotional_intensity: "低 / 中 / 高"
+  formality: "口语 / 半口语 / 半正式 / 正式"
+
+opening_patterns:
+  preferred:
+    - "直接抛痛点"
+    - "先讲经历"
+    - "先给反常识结论"
+  avoid:
+    - "在当今时代"
+    - "随着……发展"
+
+rhythm:
+  sentence_length: "偏短句 / 中等 / 偏长句"
+  paragraph_length: "每段 2-4 句"
+  pause_style: "关键观点单独成段"
+
+catchphrases:
+  preferred:
+    - "说白了"
+    - "你会发现"
+    - "问题来了"
+  use_sparingly:
+    - "其实"
+    - "因为"
+    - "然后"
+  forbidden:
+    - "家人们"
+    - "绝绝子"
+
+explanation_style:
+  preferred:
+    - "先讲人话，再讲概念"
+    - "多用生活化比喻"
+    - "多用中文商业案例"
+  avoid:
+    - "连续抽象名词"
+    - "外国案例优先"
+
+examples_preference:
+  business:
+    - "小米 / 雷军"
+    - "拼多多"
+    - "抖音 / 小红书 / B站"
+  life:
+    - "甲方改稿"
+    - "老板画饼"
+    - "点外卖"
+    - "直播间"
+  memes:
+    - "996"
+    - "遥遥领先"
+    - "主打一个……"
+
+forbidden:
+  words:
+    - "赋能"
+    - "闭环"
+    - "价值共创"
+    - "抓手"
+  tones:
+    - "营销号焦虑"
+    - "鸡汤"
+    - "强行年轻化"
+
+revision_preferences:
+  default_intensity: "中度"
+  preserve_original_viewpoint: true
+  preserve_original_structure: false
+  allow_examples: true
+  allow_restructure: true
+  output_default: "最终稿 + 主要修改点"
+
+iteration_rules:
+  - "用户明确不喜欢的表达加入 forbidden.words 或 forbidden.tones。"
+  - "用户认可的表达加入 catchphrases.preferred 或 examples_preference。"
